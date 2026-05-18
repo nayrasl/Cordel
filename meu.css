@@ -12,6 +12,7 @@
 *{
     margin: 0px;
     padding: 0px;
+    font-size: 1em;
 }
 
 html, body {
@@ -52,9 +53,11 @@ section{
     line-height: 2em;
     padding-left: 30px;
     font-family: var(--fonte3);
-    font-size: 3.5vw;
+    font-size: 3vw;
 }
-
+section > p {
+    padding-bottom: 1em;
+}
 section.normal{
     background-color: white;
     color: black;
@@ -62,11 +65,25 @@ section.normal{
 section.imagem{
     background-color: rgb(76, 76, 76);
     color: white;
+    box-shadow: inset 6px 6px 13px 0px rgb(0,0,0,0.473);
+    background-size: cover;
+    background-attachment: fixed;
 }
+
 section.imagem > p {
     display: inline-block;
-    background-color: rgb(59, 57, 57);
+    background-color: rgb(0,0, 0, 0.514);
     padding: 5px;
+    text-shadow: 1px 1px 0px black;
+}
+section#img01{
+background-image: url(imagens/background001.jpg);
+background-position: right center;
+}
+
+section#img02{
+background-image: url(imagens/background002.jpg);
+background-position: right center;
 }
 
 footer{
